@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="portrait-ascii.svg" width="620" alt="ASCII portrait">
+  <img src="portrait-ascii-loop.svg" width="620" alt="ASCII portrait">
 </div>
 
 ###
