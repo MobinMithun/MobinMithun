@@ -1,3 +1,5 @@
+<img src="portrait-ascii.svg" width="620">
+
 <p align="center">
   <img 
     src="https://media.giphy.com/media/B4dt6rXq6nABilHTYM/giphy.gif" 
