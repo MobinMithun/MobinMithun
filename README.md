@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="mob_warrior.gif" width="620" alt="ASCII portrait">
+  <img src="mob_warrior.gif" alt="MOB Warrior">
 </div>
 
 
 <div align="center">
-  <img src="github-stats.svg" width="620" alt="GitHub activity">
+  <img src="github-stats.svg" alt="GitHub activity">
 </div>
 
 ###
